@@ -1,0 +1,31 @@
+{
+	"size": [
+		76,
+		60
+	],
+	"anchor": [
+		38.0,
+		59
+	],
+	"animations": {
+		"marche": [
+			"marche_0",
+			"marche_1",
+			"marche_2",
+			"marche_3",
+			"marche_4",
+			"marche_5",
+			"marche_6",
+			"marche_7"
+		]
+	},
+	"head_top": -48,
+	"body_center": [
+		0,
+		-22
+	],
+	"mouth": [
+		26,
+		-14
+	]
+}
