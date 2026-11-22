@@ -18,7 +18,12 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "art/pixellab"
 OUT = ROOT / "assets/chat_pl"
 # animation du jeu -> (préfixe des images PixelLab, pose pour les zones du corps)
-ANIMS = {"marche": ("walk", "debout")}
+ANIMS = {
+    "marche": ("walk", "debout"), "repos": ("idle", "debout"), "manger": ("eating", "tete_basse"),
+    "boire": ("drinking", "tete_basse"), "toilette": ("licking", "assis"), "accroupi": ("sitting", "debout"),
+    "se_coucher": ("sitting-on-belly", "couche"), "couche": ("seated-on-belly-idle", "couche"),
+    "sauter": ("jump", "debout"), "bailler": ("yawning", "debout"), "colere": ("angry", "debout"),
+}
 
 
 def load(path):

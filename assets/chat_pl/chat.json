@@ -17,6 +17,113 @@
 			"marche_5",
 			"marche_6",
 			"marche_7"
+		],
+		"repos": [
+			"repos_0",
+			"repos_1",
+			"repos_2",
+			"repos_3",
+			"repos_4",
+			"repos_5",
+			"repos_6",
+			"repos_7"
+		],
+		"manger": [
+			"manger_0",
+			"manger_1",
+			"manger_2",
+			"manger_3",
+			"manger_4",
+			"manger_5",
+			"manger_6"
+		],
+		"boire": [
+			"boire_0",
+			"boire_1",
+			"boire_2",
+			"boire_3",
+			"boire_4",
+			"boire_5"
+		],
+		"toilette": [
+			"toilette_0",
+			"toilette_1",
+			"toilette_2",
+			"toilette_3",
+			"toilette_4",
+			"toilette_5",
+			"toilette_6",
+			"toilette_7",
+			"toilette_8",
+			"toilette_9",
+			"toilette_10",
+			"toilette_11"
+		],
+		"accroupi": [
+			"accroupi_0",
+			"accroupi_1",
+			"accroupi_2",
+			"accroupi_3",
+			"accroupi_4",
+			"accroupi_5",
+			"accroupi_6",
+			"accroupi_7"
+		],
+		"se_coucher": [
+			"se_coucher_0",
+			"se_coucher_1",
+			"se_coucher_2",
+			"se_coucher_3",
+			"se_coucher_4",
+			"se_coucher_5",
+			"se_coucher_6",
+			"se_coucher_7",
+			"se_coucher_8",
+			"se_coucher_9"
+		],
+		"couche": [
+			"couche_0",
+			"couche_1",
+			"couche_2",
+			"couche_3",
+			"couche_4",
+			"couche_5",
+			"couche_6",
+			"couche_7",
+			"couche_8",
+			"couche_9"
+		],
+		"sauter": [
+			"sauter_0",
+			"sauter_1",
+			"sauter_2",
+			"sauter_3",
+			"sauter_4",
+			"sauter_5",
+			"sauter_6",
+			"sauter_7"
+		],
+		"bailler": [
+			"bailler_0",
+			"bailler_1",
+			"bailler_2",
+			"bailler_3",
+			"bailler_4",
+			"bailler_5",
+			"bailler_6",
+			"bailler_7",
+			"bailler_8",
+			"bailler_9",
+			"bailler_10"
+		],
+		"colere": [
+			"colere_0",
+			"colere_1",
+			"colere_2",
+			"colere_3",
+			"colere_4",
+			"colere_5",
+			"colere_6"
 		]
 	},
 	"head_top": -48,
