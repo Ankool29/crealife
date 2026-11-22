@@ -10,6 +10,8 @@ const ACTION_ANIM := {
 	Verb.FRAPPER: "frapper", Verb.PRENDRE: "prendre", Verb.LACHER: "prendre",
 	Verb.EXAMINER: "examiner", Verb.PARLER: "parler",
 }
+## Images par seconde de chaque animation (sinon 6) ; la marche suit le pas.
+const ANIM_FPS := {"repos": 4.0, "assis": 1.2, "toilette": 6.0, "dormir": 2.5, "mort": 1.0, "parler": 7.0}
 
 var creature: CreatureSim:
 	set(value):
@@ -69,16 +71,17 @@ func _process(delta: float) -> void:
 	var f := 0
 	if anim == "marche":
 		f = int(_walked / (STRIDE * c.body_size())) % count
+	elif anim == "sauter":                     # trampoline : le saut suit le rebond
+		f = int(fmod(_t * 5.0 / PI, 1.0) * count) % count
 	else:
-		var fps := 1.2 if anim == "assis" else 2.0
-		f = int(_t * fps + _phase * 3.0) % count
+		f = int(_t * ANIM_FPS.get(anim, 6.0) + _phase * 3.0) % count
 	# clignement des yeux de temps en temps (éveillé)
 	_next_blink -= delta
 	if _next_blink <= 0.0:
 		_blink = 0.14
 		_next_blink = randf_range(2.5, 6.0)
 	_blink = maxf(0.0, _blink - delta)
-	_mat.set_shader_parameter("blink", _blink > 0.0 and anim != "dormir" and anim != "mort")
+	_mat.set_shader_parameter("blink", _blink > 0.0 or anim == "dormir" or anim == "mort")
 	# demi-tour : il se ramasse une fraction de seconde au lieu de pivoter d'un coup
 	if c.facing != _last_facing:
 		_last_facing = c.facing
@@ -126,13 +129,16 @@ func _animation() -> String:
 		return "dormir"
 	if c.nursing > 0.0 and not c.is_moving:      # la mère couchée, les petits qui tètent
 		return "manger" if c.stage == Lifecycle.Stage.BABY else "dormir"
+	if c.bounce_left > 0.0:
+		return "sauter"
 	if c.is_moving:
 		return "marche"
 	if c.is_acting() and ACTION_ANIM.has(c.get_verb()):
 		return ACTION_ANIM[c.get_verb()]
 	# au repos : assis quand il est fatigué, et de temps en temps
 	if c.level("Fatigue") > 0.25 or int(c.age / 45.0) % 3 == 0:
-		return "assis"
+		# et de temps en temps, il fait sa toilette
+		return "toilette" if int(c.age / 15.0 + _phase * 7.0) % 5 == 0 else "assis"
 	return "repos"
 
 

@@ -1,0 +1,143 @@
+{
+	"size": [
+		80,
+		64
+	],
+	"anchor": [
+		40.0,
+		63
+	],
+	"animations": {
+		"repos": [
+			"repos_0",
+			"repos_1",
+			"repos_2",
+			"repos_3",
+			"repos_4",
+			"repos_5",
+			"repos_6",
+			"repos_7"
+		],
+		"assis": [
+			"assis_0",
+			"assis_3",
+			"assis_0",
+			"assis_7",
+			"assis_0",
+			"assis_5"
+		],
+		"toilette": [
+			"toilette_0",
+			"toilette_1",
+			"toilette_2",
+			"toilette_3",
+			"toilette_4",
+			"toilette_5",
+			"toilette_6",
+			"toilette_7",
+			"toilette_8",
+			"toilette_9",
+			"toilette_10",
+			"toilette_11"
+		],
+		"marche": [
+			"marche_0",
+			"marche_1",
+			"marche_2",
+			"marche_3",
+			"marche_4",
+			"marche_5",
+			"marche_6",
+			"marche_7"
+		],
+		"manger": [
+			"manger_0",
+			"manger_1",
+			"manger_2",
+			"manger_3",
+			"manger_4",
+			"manger_5",
+			"manger_6"
+		],
+		"prendre": [
+			"prendre_0",
+			"prendre_1",
+			"prendre_2",
+			"prendre_3"
+		],
+		"examiner": [
+			"examiner_0",
+			"examiner_1",
+			"examiner_2",
+			"examiner_3",
+			"examiner_4",
+			"examiner_5"
+		],
+		"pousser": [
+			"pousser_0",
+			"pousser_1",
+			"pousser_2",
+			"pousser_3",
+			"pousser_4",
+			"pousser_5",
+			"pousser_6",
+			"pousser_7"
+		],
+		"frapper": [
+			"frapper_0",
+			"frapper_1",
+			"frapper_2",
+			"frapper_3",
+			"frapper_4",
+			"frapper_5",
+			"frapper_6"
+		],
+		"parler": [
+			"parler_0",
+			"parler_1",
+			"parler_2",
+			"parler_3",
+			"parler_4",
+			"parler_5",
+			"parler_6",
+			"parler_7",
+			"parler_8",
+			"parler_9",
+			"parler_10"
+		],
+		"dormir": [
+			"dormir_0",
+			"dormir_1",
+			"dormir_2",
+			"dormir_3",
+			"dormir_4",
+			"dormir_5",
+			"dormir_6",
+			"dormir_7",
+			"dormir_8",
+			"dormir_9"
+		],
+		"mort": [
+			"mort_0"
+		],
+		"sauter": [
+			"sauter_0",
+			"sauter_1",
+			"sauter_2",
+			"sauter_3",
+			"sauter_4",
+			"sauter_5",
+			"sauter_6",
+			"sauter_7"
+		]
+	},
+	"head_top": -44,
+	"body_center": [
+		0,
+		-22
+	],
+	"mouth": [
+		26,
+		-14
+	]
+}

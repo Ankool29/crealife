@@ -61,7 +61,8 @@ soif après un changement de comportement.
   secours, validation).
 - `data/` : catalogue des substances, des objets (`objects.json`), souche
   de départ (`genomes/souche_depart.json`, générée).
-- `tools/` : outils Python (souche, découpe des sprites). `art/` : planches
+- `tools/` : outils Python (souche, découpe des sprites ; chats :
+  `build_cat_pixellab.py`, images PixelLab dans `art/pixellab`). `art/` : planches
   d'origine générées avec ChatGPT, ignorées par Godot (`.gdignore`).
 
 ## Règles à respecter

@@ -4,7 +4,7 @@ extends RefCounted
 ## Les chats sont chargés à la demande (corps, têtes, queues, poil court ou
 ## long, avec leurs masques de pelage) pour ne pas tout mettre en mémoire.
 
-const CAT_DIR := "res://assets/chat_px/"
+const CAT_DIR := "res://assets/chat_pl/"          # chats générés par PixelLab
 const OBJECTS_DIR := "res://assets/objects/"
 ## Échelle du monde : 1 unité Blender = 120 pixels de jeu.
 const WORLD_PX_PER_UNIT := 120.0

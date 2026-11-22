@@ -6,16 +6,22 @@ les mettent à l'échelle du jeu. Ce dossier contient un fichier `.gdignore` :
 Godot ne l'importe pas, seuls les résultats dans `assets/` sont utilisés.
 
 ```sh
-python3 tools/build_cat_pixel.py      # pixel/sources/*.png (+ long/) -> assets/chat_px/
+python3 tools/build_cat_pixellab.py   # pixellab/*.png                -> assets/chat_pl/
 python3 tools/build_decor_pixel.py    # pixel/decor/*.png             -> assets/decor/px_*.png
 python3 tools/build_objects_pixel.py  # pixel/sources/objets.png      -> assets/objects/
 ```
 
-## Chats (`pixel/sources`, `pixel/sources/long`)
+## Chats (`pixellab`)
 
-Un chat gris uni sur fond magenta (#FF00FF), yeux verts, nez et oreilles
-roses, une planche par animation : repos, assis, marche, mange, pousse,
-frappe, prend, renifle, miaule, dort, mort ; même chose en poil long.
+Un chat gris uni de profil, yeux verts, oreilles roses, généré sur
+PixelLab (personnage « cat », vue de côté, 64 px) avec ses animations
+toutes faites : `<animation>_<n>.png` (idle, walk, eating, drinking,
+licking, sitting, angry, yawning, seated-on-belly-idle, jump...).
+`ANIMS` dans `tools/build_cat_pixellab.py` dit quelles images servent à
+chaque animation du jeu. Les zones du corps sont trouvées d'après l'œil
+(la tête) et l'épaisseur de la silhouette (queue, pattes).
+Anciennes planches ChatGPT : `pixel/sources` (outil `build_cat_pixel.py`,
+dont les fonctions de masques sont réutilisées).
 
 L'outil calcule pour chaque image deux masques :
 - `_m1` : position sur le corps (le long du dos, du dos au ventre) et région

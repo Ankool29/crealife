@@ -7,9 +7,12 @@ Tout le contenu est original : aucun fichier ni code du jeu Creatures n'est util
 
 ### Graphismes (pixel art, style Stardew Valley)
 
-- **Chats** : un chat gris dessiné en 11 animations, poil court et poil
-  long (`art/pixel/sources`). `tools/build_cat_pixel.py` les découpe et
-  calcule des masques (position sur le corps, extrémités, blanc, plaques) ;
+- **Chats** : un chat gris de profil généré par **PixelLab**, avec 11
+  animations dessinées image par image (`art/pixellab`) : repos, marche,
+  assis, toilette, manger, renifler, s'accroupir, colère, miauler (bâiller),
+  couché pour dormir, saut sur le trampoline. `tools/build_cat_pixellab.py`
+  les cadre et calcule des masques (position sur le corps, extrémités,
+  blanc, plaques) ;
   un shader colore chaque chat selon ses gènes. **Rayures** calculées sur
   le corps et déformées par du bruit : ondulées, irrégulières et uniques à
   chaque chat (maquereau, marbré, moucheté, tiqueté ; bracelets aux pattes,
@@ -124,10 +127,10 @@ Décisions prises :
 
 Étapes, dans l'ordre :
 
-1. **Nouveau style des chats** (concept « sprites 2D vue de côté ») : essai
-   avec une planche de marche en gris uni, validation, puis toutes les
-   planches. Plus d'images par animation, nouvelles animations (course,
-   toilette, jeu).
+1. **Nouveau style des chats** — fait : sprites PixelLab (6 à 12 images
+   par animation, toilette, saut). Reste : une version à poil long (les
+   chats à poil long s'affichent pour l'instant à poil court), et des
+   animations en plus selon les besoins (course, jeu, bébés).
 2. **Interface refaite** dans le style pixel art : boutons plus petits,
    panneaux bois et papier, police pixel.
 3. **Argent et magasin** : croquettes de plus ou moins bonne qualité (prix,
